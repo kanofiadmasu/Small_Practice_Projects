@@ -1,4 +1,4 @@
-# Collaction of small practice projects 
+# Collection of small practice projects 
 
 This repostiory is to record the collection of small projects that I built while learning programming languages, to solidfy my understanding and learn more.  
 
